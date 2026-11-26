@@ -16,7 +16,7 @@ jobs:
       - name: Install 
         uses: actions/setup-python@v3
         with:
-          python-version: "3.8"
+          python-version: "3.15"
       
       - run: pip install -r requirements.txt
       
